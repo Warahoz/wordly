@@ -1,12 +1,12 @@
 const searchForm = document.getElementById('search-form');
 const userInput = document.getElementById('user-input');
-const resultsContainer = document.getElementById('results-container');
+const resultsContainer = document.getElementById('result-container');
 const audioPlayer = document.getElementById('pronunciation-audio');
 const savedWordsBtn = document.querySelector('.saved-btn');
 
 let savedWords = JSON.parse(localStorage.getItem('savedWords')) || [];
 
-displayFavourites();
+displayFavorites();
 searchForm.addEventListener('submit',async function(event){
     event.preventDefault();
     const word = userInput.value;
@@ -53,16 +53,16 @@ function saveWord(word) {
 
         localStorage.setItem('savedWords', JSON.stringify(savedWords));
 
-        displayFavourites();
+        displayFavorites();
     }
 }
 
-function displayFavourites() {
-    const favouritesList = document.getElementById('favourites-list');
+function displayFavorites() {
+    const favoritesList = document.getElementById('favorites-list');
 
     if(savedWordsBtn) savedWordsBtn.innerText = `Saved Words (${savedWords.length})`;
 
-    favouritesList.innerHTML = "";
+    favoritesList.innerHTML = "";
 
     for (let i = 0; i < savedWords.length; i++) {
         const li = document.createElement('li');
@@ -71,16 +71,16 @@ function displayFavourites() {
 
         li.onclick = () => getWordData(savedWords[i]);
 
-        favouritesList.appendChild(li);
+        favoritesList.appendChild(li);
     }
 }
 
-function clearAllFavourites() {
+function clearAllFavorites() {
     savedWords = [];
 
     localStorage.removeItem('savedWords');
 
-    displayFavourites();
+    displayFavorites();
 }
 
 
