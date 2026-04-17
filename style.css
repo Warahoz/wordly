@@ -1,0 +1,120 @@
+    *,*::after,*::before{
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
+
+body {
+    background-color: #d7a3a3;
+    font-family: Arial, sans-serif; 
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 5%;
+    margin-bottom: 30px;
+}
+
+.Logo {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.nav-center a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#search-form {
+    margin-top: 20px;
+}
+
+#user-input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#search-button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.main-content {
+    display: flex;
+    gap: 20px; 
+    padding: 0 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.display-area {
+    flex: 2;
+    min-height: 400px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#result-container h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.definition-box {
+    border-left: 3px solid #d7a3a3; 
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.audio-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.navbar-right {
+    background: transparent;
+    border: 1px solid rgba(241, 115, 115, 0.4);
+    color: rgb(215, 152, 152);
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(246, 178, 178, 0.1);
+    background-color: rgb(215, 152, 152);
+}
+
+.navbar-right button {
+    border: none;
+    background: transparent;
+}
+

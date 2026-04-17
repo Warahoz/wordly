@@ -3,23 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly</title>
     <link rel="stylesheet" href="style.css">
-    <title>wordly</title>
 </head>
 <body>
-    <div class="Container">
-        <nav class="navbar">
-            <div class="nav-left">
-            <span class="Logo">Wordly</span>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <span class="Logo">wordly</span>
+        </div>
+        <div class="nav-center">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        
+        <div class="navbar-right">
+                <button class="saved-btn"><strong>Saved Words</strong></button>
             </div>
-            <div class="nav-center">
-                <a href="#">Home</a>
-                <a href="#"></a>
-                <a href="#">Contact</a>
-        </nav>
+    </nav>
+
+    <div class="container">
+        
+        <header class="hero-section">
+            <h1>Welcome to Wordly</h1>
+            <form id="search-form">
+                <input type="text" id="user-input" placeholder="Search for a word..." required></input>
+                <button type="submit" id="search-button">Search</button>
+            </form>
+        </header>
+
+        <main class="main-content">
             
+            <aside class="sidebar">
+                <div class="card about-box">
+                    <h3>About Us</h3>
+                    <p>Wordly is a minimalist dictionary tool built to help you discover and save new words every day.</p>
+                </div>
+
+                <div class="card wotd-box">
+                    <h3>Word of the Day</h3>
+                    <div id="wotd-content">
+                        <p><strong>Ephemeral</strong></p>
+                        <p><em>adj.</em> Lasting for a very short time.</p>
+                    </div>
+                </div>
+
+                <div class="card favorites-box">
+                    <h3>Favorites</h3>
+                    <ul id="favorites-list">
+                        <li>No words saved yet.</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <section class="display-area card">
+                <div id="result-container">
+                    <p class="placeholder-text">Type a word above to see the definition, pronunciation, and more!</p>
+                </div>
+            </section>
+
+        </main>
     </div>
 
-<script src="main.js"></script>
+    <audio id="pronunciation-audio"></audio>
+
+    <script src="main.js"></script>
 </body>
 </html>
