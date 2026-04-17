@@ -83,4 +83,9 @@ function clearAllFavorites() {
     displayFavorites();
 }
 
+function playAudio(url) {
+    audioPlayer.src = url;
+    audioPlayer.play();
+}
+
 
