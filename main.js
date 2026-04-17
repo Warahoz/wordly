@@ -15,7 +15,7 @@ searchForm.addEventListener('submit',async function(event){
 })
 
 async function getWordData(word){
-      const url = 'https://api.dictionaryapi.dev/api/v2/entries/en/${word}';
+      const url = `https://api.dictionaryapi.dev/api/v2/entries/en/${word}`;
 
       try {
         const response = await fetch(url);
@@ -48,7 +48,7 @@ function displayResults(data) {
 
 function saveWord(word) {
     if (!savedWords.includes(word)) {
-        
+
         savedWords.push(word);
 
         localStorage.setItem('savedWords', JSON.stringify(savedWords));
